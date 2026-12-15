@@ -58,7 +58,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.23)
+        version: 2.1.11(hono@5.0.2)
       '@promptward/tripwire':
         specifier: workspace:*
         version: link:../../crates/tripwire-core
@@ -66,8 +66,8 @@ importers:
         specifier: ^8.20.0
         version: 8.20.0
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.2
+        version: 5.0.2
       pg:
         specifier: ^8.23.1
         version: 8.23.1
@@ -1447,9 +1447,9 @@ packages:
     resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==}
     engines: {node: '>=6.9.0'}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.2:
+    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
+    engines: {node: '>=22.12.0'}
 
   iconv-lite@0.7.3:
     resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
@@ -2068,9 +2068,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@2.1.11(hono@4.13.23)':
+  '@hono/node-server@2.1.11(hono@5.0.2)':
     dependencies:
-      hono: 4.13.23
+      hono: 5.0.2
 
   '@inquirer/ansi@2.1.1': {}
 
@@ -2852,7 +2852,7 @@ snapshots:
 
   gensync@1.0.0-beta.2: {}
 
-  hono@4.13.23: {}
+  hono@5.0.2: {}
 
   iconv-lite@0.7.3:
     dependencies:
