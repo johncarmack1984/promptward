@@ -9,12 +9,7 @@ export type Provider = "anthropic" | "openai";
 export type FindingKind = "Injection" | "Exfiltration" | "Obfuscation";
 export type Severity = "Info" | "Low" | "Medium" | "High" | "Critical";
 export type FindingSource =
-  | "User"
-  | "System"
-  | "Tool"
-  | "Document"
-  | "McpDescription"
-  | "ModelOutput";
+  "User" | "System" | "Tool" | "Document" | "McpDescription" | "ModelOutput";
 
 export interface Finding {
   kind: FindingKind;
