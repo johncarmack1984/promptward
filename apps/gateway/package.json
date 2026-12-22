@@ -11,10 +11,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.11",
+    "@hono/node-server": "^2.1.13",
     "@promptward/tripwire": "workspace:*",
     "ajv": "^8.20.0",
-    "hono": "^5.0.2",
+    "hono": "^5.0.4",
     "pg": "^8.23.1"
   },
   "devDependencies": {
